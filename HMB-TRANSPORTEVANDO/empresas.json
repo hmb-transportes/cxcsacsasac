@@ -1,0 +1,12 @@
+{
+  "empresas": [
+    {
+      "codigo": "HMB-ADMIN01",
+      "nome": "HMB TRANSPORTES",
+      "ativo": true,
+      "dataCriacao": "2026-06-11T00:00:00.000Z",
+      "dataAtivacao": "2026-06-11T00:00:00.000Z"
+    }
+  ],
+  "ultimaAtualizacao": "2026-06-11T00:00:00.000Z"
+}
